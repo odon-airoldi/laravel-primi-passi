@@ -3,9 +3,8 @@
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('home', [
-        'title' => 'Laravel Primi Passi'
-    ]);
+    $title = "Laravel Primi Passi";
+    return view('home', compact('title'));
 })->name('home');
 
 
